@@ -95,7 +95,6 @@ em{font-style:normal;background:linear-gradient(90deg,#c5809f,var(--peach));-web
 .filter:hover{color:var(--ink)}
 .filter.active{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}
 .project-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px}
-.non-design-grid{margin-top:32px;display:grid;grid-template-columns:minmax(0,640px)}
 .project-card{padding:12px;background:var(--glass);border:1px solid var(--glass-line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;
   -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);transition:transform .3s}
 .project-card:hover{transform:translateY(-4px)}
@@ -109,8 +108,6 @@ em{font-style:normal;background:linear-gradient(90deg,#c5809f,var(--peach));-web
 .project-info>p:not(.project-type){margin:0;font-size:14px;color:var(--muted)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .tags span{font-size:11px;font-weight:500;color:var(--muted);background:rgba(147,80,115,.28);border-radius:999px;padding:4px 11px}
-.non-design-card{display:block;padding:12px}
-.non-design-card .project-info{padding:24px 22px 22px}
 .text-link,.project-card-action{display:inline-flex;margin-top:18px;font-size:14px;font-weight:700;color:var(--accent-ink);border-bottom:1.5px solid currentColor;padding-bottom:2px}
 
 /* Experience */
